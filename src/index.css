@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f3f0e8;
+  --color-ink: #1c1915;
+  --color-muted: #6d655b;
+  --color-line: #e4dccf;
+  --color-card: #fffdf8;
+  --color-gold: #e0a21b;
+  --color-gold-deep: #8a6110;
+  --color-ink-soft: #2c261f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #8a6110;
+  outline-offset: 2px;
+}
+
+.range {
+  --pct: 50%;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.range:focus {
+  outline: none;
+}
+
+.range:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid #8a6110;
+  outline-offset: 2px;
+}
+
+.range::-webkit-slider-runnable-track {
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #e0a21b var(--pct), #e6dfd2 var(--pct));
+}
+
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 34px;
+  height: 34px;
+  margin-top: -12px;
+  border-radius: 999px;
+  border: 3px solid #e0a21b;
+  background: #fffdf8;
+  box-shadow: 0 2px 6px rgba(60, 40, 10, 0.18);
+}
+
+.range::-moz-range-track {
+  height: 10px;
+  border: none;
+  border-radius: 999px;
+  background: #e6dfd2;
+}
+
+.range::-moz-range-progress {
+  height: 10px;
+  border-radius: 999px;
+  background: #e0a21b;
+}
+
+.range::-moz-range-thumb {
+  width: 34px;
+  height: 34px;
+  border: 3px solid #e0a21b;
+  border-radius: 999px;
+  background: #fffdf8;
+  box-shadow: 0 2px 6px rgba(60, 40, 10, 0.18);
+}
